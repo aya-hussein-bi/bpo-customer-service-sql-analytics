@@ -1,0 +1,21 @@
+agent_id,agent_name,team_name,shift,hire_date
+AG001,Omar Khaled,Billing_ES,Morning,2024-01-01
+AG002,Nour El-Din,TechSupport_EN,Morning,2025-02-04
+AG003,Mariam Adel,Retention_VIP,Morning,2026-03-07
+AG004,Youssef Tarek,General_EN ,Morning,2024-04-10
+AG005,Salma Hany,Billing_ES,Morning,2025-05-13
+AG006,Karim Mostafa,TechSupport_EN,Morning,2026-06-16
+AG007,Heba Samir,Retention_VIP,Morning,2024-07-19
+AG008,Ahmed Nabil,General_EN,Morning,2025-08-22
+AG009,Dina Ashraf,Billing_ES,Morning,2026-09-25
+AG010,Mostafa Reda,TechSupport_EN,Morning,2024-01-03
+AG011,Rana Magdy,Retention_VIP,Evening,2025-02-06
+AG012,Tarek Essam,General_EN ,Evening,2026-03-09
+AG013,Yara Gamal,Billing_ES,Evening,2024-04-12
+AG014,Hassan Fathy,TechSupport_EN,Evening,2025-05-15
+AG015,Laila Sherif,Retention_VIP,Evening,2026-06-18
+AG016,Ziad Waleed,General_EN,Evening,2024-07-21
+AG017,Noha Ibrahim,Billing_ES,Evening,2025-08-24
+AG018,Seif El-Sayed,TechSupport_EN,Evening,2026-09-02
+AG019,Mona Lotfy,Retention_VIP,Evening,2024-01-05
+AG020,Ali Mahmoud,General_EN,Evening,2025-02-08
